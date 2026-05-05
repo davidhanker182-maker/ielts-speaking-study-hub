@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IELTS Speaking 7.5 Study Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Open navigation">☰</button>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="brand-mark">7.5</span>
+      <div>
+        <strong>Study Hub</strong>
+        <small>IELTS Speaking</small>
+      </div>
+    </div>
+    <nav class="nav" id="navList" aria-label="Study sections"></nav>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Memorize · Search · Review</p>
+        <h1>IELTS Speaking 7.5 Study Hub</h1>
+      </div>
+      <div class="tools">
+        <label class="search-wrap">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="搜索素材、表达、中文关键词、Part 3 话题...">
+        </label>
+        <button class="ghost-btn" id="clearSearch" type="button">清除搜索</button>
+        <label class="switch">
+          <input id="memorizeToggle" type="checkbox">
+          <span class="slider"></span>
+          <span class="switch-text">Memorization Mode</span>
+        </label>
+      </div>
+    </header>
+
+    <section class="hero-card">
+      <div>
+        <p class="eyebrow">Active recall first</p>
+        <h2>先背 30 秒版，再展开完整版校对</h2>
+        <p>默认保留标题、标签、关键词和压缩版。英文示范答案、中文理解、高分表达、可替换句和 checklist 都可以按需展开。</p>
+      </div>
+      <div class="hero-stats">
+        <div><strong id="materialCount">0</strong><span>Part 2 素材</span></div>
+        <div><strong id="domainCount">0</strong><span>Part 3 话题域</span></div>
+        <div><strong id="resultCount">All</strong><span>当前显示</span></div>
+      </div>
+    </section>
+
+    <div id="searchEmpty" class="empty-state" hidden>
+      没有找到匹配内容。换一个关键词试试，或清除搜索。
+    </div>
+
+    <div id="app"></div>
+  </main>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
